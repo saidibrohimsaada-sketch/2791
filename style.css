@@ -1,0 +1,22 @@
+.o{
+    background-color: yellowgreen;
+    text-align: center;
+    color: white;
+    padding: 10px 5px;
+}
+.a{
+    height: 50px;
+}
+input{
+    width: 350px;
+}
+.q{
+    background-color: rgb(238, 238, 238);
+}
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.w{
+    width: 100%;
+}
